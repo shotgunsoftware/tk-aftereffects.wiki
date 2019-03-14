@@ -1,7 +1,6 @@
 The Shotgun engine for After Effects provides a platform for integrating Shotgun
 into your After Effects workflow. It consists of a standard Shotgun Pipeline
-Toolkit engine and an Adobe CC extension built upon Adobe's
-[Common Extensibility Platform](https://github.com/Adobe-CEP/CEP-Resources#getting-started-with-the-creative-cloud-extension-sdk)
+Toolkit engine and relies on the [tk-framework-adobe](https://github.com/shotgunsoftware/tk-framework-adobe)
 (CEP).
 
 Once enabled, a **Shotgun Adobe Panel** panel becomes available in After Effects. It displays
