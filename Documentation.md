@@ -14,9 +14,8 @@ The Shotgun extension panel uses the same color palette and basic layout as
 native After Effects panels. It is comprised of five components:
 
 <center>
-![Components](images/extension_components.png)
+<img src='images/extension_components.png'/>
 </center>
-<br><br>
 
 1. **Context Header** - Thumbnail and fields for the current context.
 2. **Favorites Shelf** - Designed to show the most commonly-used apps for the current context.
@@ -40,7 +39,7 @@ Once the extension is installed, it will need to be launched via the extensions
 menu in After Effects.
 
 <center>
-![Extensions Menu](images/extensions_menu.png)
+<img src='images/extensions_menu.png'/>
 </center>
 
 This will only need to be done once and the Shotgun extension panel can remain
@@ -63,7 +62,7 @@ The context header is a customizable area which can display information about
 the current Shotgun context.
 
 <center>
-![Context Header](images/extension_header.png)
+<img src='images/extension_header.png'/>
 </center>
 
 The context is determined by the currently-active document. Once the context is
@@ -83,7 +82,7 @@ the most commonly used Toolkit apps readily available and easy to find just
 under the context header.
 
 <center>
-![Shelf](images/extension_shelf.png)
+<img src='images/extension_shelf.png'/>
 </center>
 
 The shelf displays the favorited commands as buttons that, when moused over,
@@ -102,7 +101,7 @@ The command list shows the other "regular" commands that are registered for the
 current context.
 
 <center>
-![Commands](images/extension_commands.png)
+<img src='images/extension_commands.png'/>
 </center>
 
 Typically, apps installed within a pipeline configuration will register one or
@@ -120,7 +119,7 @@ Any commands registered as context menu commands will show in the Shotgun
 extension panel's context menu.
 
 <center>
-![Context Menu](images/extension_context_menu.png)
+<img src='images/extension_context_menu.png'/>
 </center>
 
 Like the other command areas, these commands will change along with the context.
@@ -133,7 +132,7 @@ The logging console shows all of the logging output from both the CEP Javascript
 interpreter and Toolkit's Python process.
 
 <center>
-![Console](images/extension_console.png)
+<img src='images/extension_console.png'/>
 </center>
 
 If there are any issues with the extension that require support, the logging
