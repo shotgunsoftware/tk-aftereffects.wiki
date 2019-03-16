@@ -33,7 +33,7 @@ as the other Shotgun integrations. For information on installing engines and
 apps, see the
 [Administering Toolkit](https://support.shotgunsoftware.com/hc/en-us/articles/219033178-Administering-Toolkit)
 article. In addition, you can reference the
-[default toolkit config](https://github.com/shotgunsoftware/tk-config-default)
+[default toolkit config](https://github.com/shotgunsoftware/tk-config-default2)
 as an example of how to configure the integration.
 
 # Enabling the extension
