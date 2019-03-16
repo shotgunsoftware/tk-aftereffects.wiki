@@ -7,6 +7,9 @@ Once enabled, a **Shotgun Adobe Panel** panel becomes available in After Effects
 information about the current Shotgun context as well as the commands that are
 registered for the apps installed in that context.
 
+<center>
+<img src='images/aftereffects_extension.png'/>
+</center>
 
 # Interface Overview
 
@@ -39,7 +42,7 @@ Once the extension is installed, it will need to be launched via the extensions
 menu in After Effects.
 
 <center>
-<img src='images/extensions_menu.png'/>
+<img src='images/extension_menu.png'/>
 </center>
 
 This will only need to be done once and the Shotgun extension panel can remain
