@@ -198,6 +198,28 @@ see four favorited commands: the file open and save dialogs from the
 `tk-multi-workfiles2` app as well as the standard Toolkit publish and snapshot
 dialogs. These four commands will now show in the favorites shelf.
 
+## Environment variables
+
+To aid in debugging, there are a set of environment variables that change some
+of the engine's default values:
+
+`SHOTGUN_ADOBE_HEARTBEAT_INTERVAL` - The Python heartbeat interval in seconds (default is 1 second).
+
+`SHOTGUN_ADOBE_HEARTBEAT_TOLERANCE` - The number of heartbeat errors before
+quitting (default is 2). The legacy environment variable
+`SGTK_PHOTOSHOP_HEARTBEAT_TOLERANCE` is also respected if set.
+
+`SHOTGUN_ADOBE_NETWORK_DEBUG` - Include additional networking debug messages
+when logging output. The legacy environment variable
+`SGTK_PHOTOSHOP_NETWORK_DEBUG` is also respected if set.
+
+`SHOTGUN_ADOBE_PYTHON` - The path to the Python executable to use when launching the
+engine. If not set, the system Python is used. If Photoshop is launched from a Python process, like Shotgun Desktop or via the tk-shell engine, the Python used by that process will be used by the Photoshop integration.
+
+Note: Additional environment variables exist in the Adobe Framework. For details, please see the
+[developer documentation](https://developer.shotgunsoftware.com/tk-framework-adobe/).
+
+
 ## Context fields display hook
 
 The engine comes with a hook to control the fields displayed in the
@@ -230,4 +252,4 @@ The [default hook implementation](https://github.com/shotgunsoftware/tk-aftereff
 
 ## After Effects API
 
-Please see the [developers documentation](https://developer.shotgunsoftware.com/tk-aftereffects) for details on the After Effects API.
+Please see the [developer documentation](https://developer.shotgunsoftware.com/tk-aftereffects) for details on the After Effects API.
