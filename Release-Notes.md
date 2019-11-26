@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v0.1.3
+**2019-Nov-26**
+
+Added support for opening a file on startup.
+
+*Details:*
+
+Before launching After Effects, you can set the `SGTK_FILE_TO_OPEN` environment variable to point to a valid AEP file path and it will open this file once After Effects launches.
+
 # v0.1.2
 **2019-Mar-17**
 
