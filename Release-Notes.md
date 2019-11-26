@@ -10,7 +10,7 @@ Added support for opening a file on startup.
 
 *Details:*
 
-Before launching After Effects, you can set the `SGTK_FILE_TO_OPEN` environment variable to point to a valid AEP file path and it will open this file once After Effects launches.
+When using this update, and the v0.3.1 release of `tk-shotgun-launchpublish` you can now use the Toolkit action "Open In Associated Application" on an After Effects `PublishedFile` entity via the Shotgun site, to launch After Effects with the Shotgun integration and open the chosen `PublishedFile`.
 
 # v0.1.2
 **2019-Mar-17**
