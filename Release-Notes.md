@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v0.2.0
+**2020-Mar-12**
+
+A bugfix and adds Python 3 support.
+
+*Details:*
+
+Fixes a bug with the Shotgun panel actions. Previously actions like "Set to in progress" and "Assign to yourself" would error.
+
 # v0.1.4
 **2019-Nov-26**
 
